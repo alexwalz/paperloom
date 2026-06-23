@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Paperloom mark</title>
+  <desc id="desc">A custom letter P monogram for Paperloom.</desc>
+  <rect width="512" height="512" rx="112" fill="#ecf3f5"/>
+  <path
+    fill="#24211c"
+    fill-rule="evenodd"
+    d="M144 367c0 16 16 27 32 27h18c20 0 32-11 32-27v-57h40c63 0 104-39 104-96 0-56-41-95-104-95h-89c-17 0-33 12-33 28v220Zm82-189v74h37c35 0 58-14 58-38 0-23-23-36-58-36h-37Z"
+  />
+</svg>
